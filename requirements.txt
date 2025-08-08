@@ -1,0 +1,7 @@
+streamlit
+pandas
+openpyxl
+streamlit-excel-table
+matplotlib
+wordcloud
+streamlit-aggrid

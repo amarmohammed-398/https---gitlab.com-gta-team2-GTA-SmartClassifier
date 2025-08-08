@@ -1,0 +1,13 @@
+[global]
+developmentMode = false
+
+[server]
+headless = true
+port = 8501
+
+[theme]
+primaryColor = "#00AFE9"  # Barclays Light Blue
+backgroundColor = "#F5F7FA"  # Light neutral background for a clean look
+secondaryBackgroundColor = "#FFFFFF"  # White for cards and containers
+textColor = "#1C1C1C"  # Dark grey for readability
+font = "sans serif"
