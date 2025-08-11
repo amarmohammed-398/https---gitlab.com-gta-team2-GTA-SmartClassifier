@@ -40,7 +40,7 @@ if uploaded_file:
         render_dashboard(df, text_col)
 
     with tab2:
-        show_raw_data(df, uploaded_file)
+        show_raw_data(uploaded_file)
 
     with tab3:
         chat_interface(df)
