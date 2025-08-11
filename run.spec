@@ -5,7 +5,7 @@ a = Analysis(
     ['run.py'],
     pathex=[],
     binaries=[],
-    datas=[('streamlit_app.py', '.')],
+    datas=[('main.py', '.')],
     hiddenimports=[],
     hookspath=['hooks'],
     hooksconfig={},

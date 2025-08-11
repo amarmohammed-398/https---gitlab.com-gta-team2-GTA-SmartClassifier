@@ -1,13 +1,4 @@
-**Amar's Notes:**
-```bash
-VE: venv\Scripts\activate
-```
-```bash
-.exe: pyinstaller --onefile --additional-hooks-dir=hooks --add-data "streamlit_app.py;." run.py       (run in VE)
-```
-```bash
-Dev mode run: streamlit run streamlit_app.py                                            (run in VE)
-```
-```bash
-Package update:  pip freeze > requirents.txt
-```
+1. High-Level UML & Pipeline diagrams
+2. How do run code in dev mode
+3. How to run code in build mode
+4. User manuel
